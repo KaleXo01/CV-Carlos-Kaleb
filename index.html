@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Currículum — Carlos Kaleb Reyes Díaz</title>
+  <style>
+    :root{
+      --bg:#f6f7fb;
+      --card:#ffffff;
+      --accent:#0f62fe;
+      --muted:#6b7280;
+      --text:#0f1724;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#f2f4f8);color:var(--text);line-height:1.45}
+    .container{max-width:900px;margin:36px auto;padding:28px}
+    .card{display:flex;gap:28px;background:var(--card);border-radius:12px;padding:28px;box-shadow:0 6px 20px rgba(18,24,40,0.06)}
+
+    .col-left{width:320px;flex-shrink:0}
+    .header-left{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+    .photo{
+      height:110px;
+      width:110px;
+      border-radius:50%;
+      overflow:hidden;
+      background:#d1d5db;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      color:#374151;
+      font-size:28px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    }
+    .photo img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+    }
+
+    .name{font-size:22px;font-weight:700;margin:0}
+    .meta{color:var(--muted);font-size:14px;margin-top:4px}
+    .section{margin-top:20px}
+    .section h3{font-size:13px;margin:0 0 10px 0;letter-spacing:0.6px;color:var(--muted);text-transform:uppercase}
+    .skill-pill{display:inline-block;padding:6px 10px;margin:6px 6px 0 0;border-radius:999px;background:#e5e7eb;font-size:13px;color:var(--text)}
+    .contact-list{font-size:14px;color:var(--text)}
+    .contact-list a{color:inherit;text-decoration:none}
+
+    .col-right{flex:1}
+    .headline{display:flex;align-items:flex-start;justify-content:space-between}
+    .profile{margin-top:6px;color:var(--text)}
+    .job{margin-bottom:14px}
+    .job h4{margin:0;font-size:15px}
+    .job .meta{font-size:13px;color:var(--muted);margin-top:4px}
+    .job ul{margin:8px 0 0 18px}
+    .project-tech{font-size:13px;color:var(--muted);margin-top:6px}
+
+    @media (max-width:800px){
+      .card{flex-direction:column}
+      .col-left{width:100%}
+      .photo{height:88px;width:88px}
+    }
+    @media print{
+      body{background:#fff}
+      .container{max-width:100%;padding:0}
+      .card{box-shadow:none;border-radius:0}
+    }
+
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <aside class="col-left">
+        <!-- Cabecera con foto y nombre -->
+        <div class="header-left">
+          <div class="photo">
+            <!-- Coloca aquí tu imagen -->
+            <img src="img/perfil.jpg" alt="Carlos Kaleb Reyes Díaz" onerror="this.style.display='none'; this.parentElement.innerText='CK';">
+          </div>
+          <div>
+            <div class="name">Carlos Kaleb Reyes Díaz</div>
+            <div class="meta">Desarrollador Frontend | Acapulco, Gro., México</div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h3>Contacto</h3>
+          <div class="contact-list">
+            <div>📧 <a href="mailto:carloskalebreyesdiaz@gmail.com">carloskalebreyesdiaz@gmail.com</a></div>
+            <div>📞 744 309 4657</div>
+            <div>📍 Acapulco, Gro., México</div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h3>Habilidades técnicas</h3>
+          <div>
+            <span class="skill-pill">HTML</span>
+            <span class="skill-pill">CSS</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">Git</span>
+            <span class="skill-pill">Diseño Responsivo</span>
+          </div>
+        </div>
+
+        <div class="section">
+          <h3>Idiomas</h3>
+          <div class="muted">Español (nativo)</div>
+          <div class="muted">Inglés (intermedio)</div>
+        </div>
+
+        <div class="section">
+          <h3>Formación</h3>
+          <div class="muted">Ingeniería en Sistemas Computacionales</div>
+          <div class="muted">Grupo Tecnológico Universitario Campus Chilpancingo — En curso</div>
+        </div>
+      </aside>
+
+      <main class="col-right">
+        <div class="headline">
+          <div>
+            <h2 style="margin:0">Perfil profesional</h2>
+          </div>
+        </div>
+
+        <p class="profile">
+          Desarrollador frontend con experiencia en HTML, CSS y JavaScript. Apasionado por el diseño web, la creación de interfaces limpias y funcionales, y la mejora continua. Capaz de desarrollar sitios web desde cero, incluyendo este CV como ejemplo de sus habilidades.
+        </p>
+
+        <section class="section">
+          <h3>Experiencia y proyectos</h3>
+
+          <article class="job">
+            <h4>Proyecto: CV Personal — Desarrollo Web</h4>
+            <div class="meta">2025</div>
+            <ul>
+              <li>Desarrollo completo de un currículum en formato web utilizando HTML, CSS y JavaScript.</li>
+              <li>Diseño moderno y responsivo enfocado en mostrar habilidades frontend.</li>
+              <li>Implementación de estructura semántica, estilo limpio y compatibilidad con distintos dispositivos.</li>
+            </ul>
+            <div class="project-tech">Tecnologías: HTML, CSS, JavaScript</div>
+          </article>
+
+          <article class="job">
+            <h4>Proyecto: Página Personal / Portafolio</h4>
+            <div class="meta">2024</div>
+            <ul>
+              <li>Creación de un portafolio web para mostrar proyectos y habilidades de desarrollo frontend.</li>
+              <li>Uso de buenas prácticas de maquetación y responsive design.</li>
+            </ul>
+            <div class="project-tech">Tecnologías: HTML, CSS, JavaScript</div>
+          </article>
+        </section>
+
+        <section class="section">
+          <h3>Educación & certificados</h3>
+          <div>
+            <strong>Ingeniería en Sistemas Computacionales</strong> — Grupo Tecnológico Universitario Campus Chilpancingo<br>
+            <span class="muted">En curso</span>
+          </div>
+        </section>
+
+        <section class="section">
+          <h3>Extras</h3>
+          <ul>
+            <li>Interés en el desarrollo web moderno y la creación de interfaces intuitivas.</li>
+            <li>Disponibilidad para trabajo remoto y proyectos freelance.</li>
+          </ul>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
